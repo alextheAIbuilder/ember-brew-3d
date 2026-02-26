@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ember-brown: #3E2723;
+  --ember-cream: #FFF8E7;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: #1A0E0A;
+  color: #FFF8E7;
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+::selection {
+  background: #D4A574;
+  color: #1A0E0A;
+}
